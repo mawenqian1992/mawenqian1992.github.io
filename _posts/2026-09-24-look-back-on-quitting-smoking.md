@@ -4,7 +4,6 @@ date: 2026-09-24
 filename: 2026-09-24-look-back-on-quitting-smoking
 category: 杂文
 tags:
-  - 戒烟
   - 自传
 share: true
 ---
